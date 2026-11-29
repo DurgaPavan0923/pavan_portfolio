@@ -22,14 +22,14 @@
       "color": "#DA5B0B"
     },
     {
-      "name": "TypeScript",
-      "percentage": 3,
-      "color": "#3178c6"
-    },
-    {
       "name": "Python",
       "percentage": 3,
       "color": "#3572A5"
+    },
+    {
+      "name": "TypeScript",
+      "percentage": 3,
+      "color": "#3178c6"
     },
     {
       "name": "HTML",
@@ -84,7 +84,7 @@
       "forks": 0,
       "url": "https://github.com/DurgaPavan0923/IRA",
       "updatedAt": "2026-08-31T07:26:51Z",
-      "updatedRelative": "2mo ago"
+      "updatedRelative": "3mo ago"
     }
   ],
   "verifiedContributions": [
@@ -2505,6 +2505,6 @@
       }
     ]
   },
-  "fetchedAt": "2026-11-29T06:35:08.107Z",
+  "fetchedAt": "2026-11-29T20:11:48.371Z",
   "isStale": true
 }
