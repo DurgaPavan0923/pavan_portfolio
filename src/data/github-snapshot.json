@@ -22,14 +22,14 @@
       "color": "#DA5B0B"
     },
     {
-      "name": "Python",
-      "percentage": 3,
-      "color": "#3572A5"
-    },
-    {
       "name": "TypeScript",
       "percentage": 3,
       "color": "#3178c6"
+    },
+    {
+      "name": "Python",
+      "percentage": 3,
+      "color": "#3572A5"
     },
     {
       "name": "HTML",
@@ -101,22 +101,6 @@
   "calendar": {
     "totalContributions": 338,
     "weeks": [
-      {
-        "contributionDays": [
-          {
-            "contributionCount": 0,
-            "date": "2025-12-12",
-            "weekday": 5,
-            "contributionLevel": "NONE"
-          },
-          {
-            "contributionCount": 0,
-            "date": "2025-12-13",
-            "weekday": 6,
-            "contributionLevel": "NONE"
-          }
-        ]
-      },
       {
         "contributionDays": [
           {
@@ -2508,9 +2492,19 @@
             "contributionLevel": "NONE"
           }
         ]
+      },
+      {
+        "contributionDays": [
+          {
+            "contributionCount": 0,
+            "date": "2026-12-13",
+            "weekday": 0,
+            "contributionLevel": "NONE"
+          }
+        ]
       }
     ]
   },
-  "fetchedAt": "2026-12-12T21:51:12.247Z",
+  "fetchedAt": "2026-12-13T12:36:09.902Z",
   "isStale": true
 }
