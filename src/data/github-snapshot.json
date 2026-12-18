@@ -22,14 +22,14 @@
       "color": "#DA5B0B"
     },
     {
-      "name": "TypeScript",
-      "percentage": 3,
-      "color": "#3178c6"
-    },
-    {
       "name": "Python",
       "percentage": 3,
       "color": "#3572A5"
+    },
+    {
+      "name": "TypeScript",
+      "percentage": 3,
+      "color": "#3178c6"
     },
     {
       "name": "HTML",
@@ -2511,6 +2511,6 @@
       }
     ]
   },
-  "fetchedAt": "2026-12-18T04:42:27.605Z",
+  "fetchedAt": "2026-12-18T12:18:06.344Z",
   "isStale": true
 }
