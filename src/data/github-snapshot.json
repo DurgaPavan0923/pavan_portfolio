@@ -22,14 +22,14 @@
       "color": "#DA5B0B"
     },
     {
-      "name": "TypeScript",
-      "percentage": 3,
-      "color": "#3178c6"
-    },
-    {
       "name": "Python",
       "percentage": 3,
       "color": "#3572A5"
+    },
+    {
+      "name": "TypeScript",
+      "percentage": 3,
+      "color": "#3178c6"
     },
     {
       "name": "HTML",
@@ -60,7 +60,7 @@
       "forks": 0,
       "url": "https://github.com/DurgaPavan0923/AI-Resume-Screening-Job-Match-System",
       "updatedAt": "2026-08-27T05:21:26Z",
-      "updatedRelative": "3mo ago"
+      "updatedRelative": "4mo ago"
     },
     {
       "name": "RajanaDurgaPavanKumar_C1_ONLINETIHIITG",
@@ -2511,6 +2511,6 @@
       }
     ]
   },
-  "fetchedAt": "2026-12-25T05:16:55.194Z",
+  "fetchedAt": "2026-12-25T13:23:10.393Z",
   "isStale": true
 }
